@@ -1,4 +1,4 @@
-# Omnical
+# Omnical: DEPRECATED
 
 This is omnical, a module for redundant-baseline calibration of interferometric visibilities [(Liu et al. 2010)](https://arxiv.org/abs/1001.5268). It was used for [Zheng et al. (2014)](https://arxiv.org/abs/1405.5527) and [Ali et al. (2015)](https://arxiv.org/abs/1502.06016) and [early HERA analysis](http://reionization.org/wp-content/uploads/2018/07/IDR2.1_Memo_v2.html). 
 
